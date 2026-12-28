@@ -1,4 +1,4 @@
-![Hasindu Sanahas — Code × Create. Developer from Sri Lanka building tools, games and AI experiments](banner.png)
+![Hasindu Sanahas — Code × Create. Developer from Sri Lanka building tools, games and AI experiments.](banner.svg)
 
 ## Tools, games & AI experiments
 
