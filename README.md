@@ -4,6 +4,8 @@
 
 I build practical tools for small businesses, browser games, and AI experiments — from WhatsApp automation to reading ancient Sinhala stone inscriptions.
 
+🏆 Achievements: Pull Shark x2 · YOLO · Quickdraw · Developer Program Member
+
 ## 🚀 Featured projects
 - **[WA Manager](https://github.com/HasinduSanahas/wa-manager)** — WhatsApp message manager for small businesses (contacts, CSV import, {{name}} templates, demo + Cloud API modes) · https://hasindusanahas.github.io/wa-manager/
 - **Dark Samantha: Origins** — Sri Lankan first-person psychological horror game (Godot 4) — contributor
@@ -16,5 +18,7 @@ JavaScript · HTML/CSS · Python · Godot · Three.js · Node.js
 ## 🌱 Currently
 - Building small-business tools for Sri Lanka
 - Learning AI/ML and game development
+
+🌱 Currently building small-business tools and AI experiments from Sri Lanka.
 
 📫 Reach me through my projects — issues and ideas welcome!
