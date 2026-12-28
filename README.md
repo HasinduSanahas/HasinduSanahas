@@ -5,10 +5,10 @@
 I build practical tools for small businesses, browser games, and AI experiments — from WhatsApp automation to reading ancient Sinhala stone inscriptions.
 
 ## 🚀 Featured projects
-- **WA Manager** — WhatsApp message manager for small businesses (contacts, CSV import, {{name}} templates, demo + Cloud API modes) · https://hasindusanahas.github.io/wa-manager/
+- **[WA Manager](https://github.com/HasinduSanahas/wa-manager)** — WhatsApp message manager for small businesses (contacts, CSV import, {{name}} templates, demo + Cloud API modes) · https://hasindusanahas.github.io/wa-manager/
 - **Dark Samantha: Origins** — Sri Lankan first-person psychological horror game (Godot 4) — contributor
 - **Sri Lankan Sign Language Detector** — camera-based sign recognition experiments
-- **Sel Lipi OCR** — reading ancient Sinhala stone inscriptions with ML
+- **[Sel Lipi OCR](https://github.com/HasinduSanahas/sel-lipi-ocr)** — reading ancient Sinhala stone inscriptions with ML
 
 ## 🛠️ Tech I use
 JavaScript · HTML/CSS · Python · Godot · Three.js · Node.js
