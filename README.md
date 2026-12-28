@@ -1,6 +1,6 @@
 # Hi, I'm Hasindu Sanahas 👋
 
-Sri Lankan developer building practical tools, games and AI experiments — and teaching O/L ICT.
+Sri Lankan developer building practical tools, games and AI experiments.
 
 ## 🚀 Featured projects
 - **WA Manager** — WhatsApp message manager for small businesses (contacts, CSV import, {{name}} templates, demo + Cloud API modes) · https://hasindusanahas.github.io/wa-manager/
@@ -14,6 +14,5 @@ JavaScript · HTML/CSS · Python · Godot · Three.js · Node.js
 ## 🌱 Currently
 - Building small-business tools for Sri Lanka
 - Learning AI/ML and game development
-- Teaching ICT (Grades 10–11), Kirillawala + online
 
 📫 Reach me through my projects — issues and ideas welcome!
