@@ -1,6 +1,8 @@
-# Hi, I'm Hasindu Sanahas 👋
+![Hasindu Sanahas — Code × Create. Developer from Sri Lanka building tools, games and AI experiments.](banner.svg)
 
-Sri Lankan developer building practical tools, games and AI experiments.
+## Tools, games & AI experiments
+
+I build practical tools for small businesses, browser games, and AI experiments — from WhatsApp automation to reading ancient Sinhala stone inscriptions.
 
 ## 🚀 Featured projects
 - **WA Manager** — WhatsApp message manager for small businesses (contacts, CSV import, {{name}} templates, demo + Cloud API modes) · https://hasindusanahas.github.io/wa-manager/
