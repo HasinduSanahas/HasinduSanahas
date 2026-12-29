@@ -4,7 +4,7 @@
 
 I build practical tools for small businesses, browser games, and AI experiments — from WhatsApp automation to reading ancient Sinhala stone inscriptions.
 
-🏆 Achievements: Pull Shark x2 · YOLO · Quickdraw · Developer Program Member
+🏆 Achievements: Pull Shark x2 · YOLO · Quickdraw · Developer Program Member · Sel Lipi OCR open source (Dec 2026)
 
 ## 🚀 Featured projects
 - **[WA Manager](https://github.com/HasinduSanahas/wa-manager)** — WhatsApp message manager for small businesses (contacts, CSV import, {{name}} templates, demo + Cloud API modes) · https://hasindusanahas.github.io/wa-manager/
@@ -17,7 +17,7 @@ JavaScript · HTML/CSS · Python · Godot · Three.js · Node.js
 
 ## 🌱 Currently
 - Building small-business tools for Sri Lanka
-- Learning AI/ML and game development
+- Learning AI/ML and game development; sharing Sel Lipi OCR progress in short reels and English/Sinhala FAQs (Dec 29, 2026)
 
 🌱 Currently building small-business tools and AI experiments from Sri Lanka.
 
