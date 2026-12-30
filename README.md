@@ -22,3 +22,14 @@ JavaScript · HTML/CSS · Python · Godot · Three.js · Node.js
 🌱 Currently building small-business tools and AI experiments from Sri Lanka.
 
 📫 Reach me through my projects — issues and ideas welcome!
+
+
+## Find me
+
+- Portfolio: https://hasindusanahas.github.io
+- GitHub: https://github.com/HasinduSanahas
+
+## Currently
+
+- Building practical tools for small businesses, browser games, and AI experiments.
+- Sel Lipi OCR: held-out v10 figures are 40.4% (Brahmi) and 19.7% (Sinhala handwriting) — see the repository for honest limits.
