@@ -33,3 +33,4 @@ JavaScript · HTML/CSS · Python · Godot · Three.js · Node.js
 
 - Building practical tools for small businesses, browser games, and AI experiments.
 - Sel Lipi OCR: held-out v10 figures are 40.4% (Brahmi) and 19.7% (Sinhala handwriting) — see the repository for honest limits.
+- January 1, 2027: starting the year documenting Sel Lipi OCR, WA Manager, and this profile — see [project index](docs/PROJECT-INDEX.md), [learning log](docs/LEARNING-LOG.md), [2027 goals](docs/GOALS-2027.md), [open source](docs/OPEN-SOURCE.md), [tech stack](docs/TECH-STACK.md), and [build in public](docs/BUILD-IN-PUBLIC.md).
